@@ -1,13 +1,13 @@
 window.TXT = {
   nav: {
     home: ['Home', '首页'], start: ['Start here', '新手指南'], map: ['Map', '地图'], quests: ['Side quests', '小任务'],
-    secrets: ['Secrets', '隐藏任务'], bosses: ['World Bosses', '世界首领'], pets: ['Pets', '宠物'], progress: ['Floors & Tower', '层数和塔'], faq: ['Questions', '常见问题'],
+    secrets: ['Secrets', '隐藏任务'], bosses: ['World Bosses', '世界首领'], pets: ['Pets', '宠物'], items: ['Items', '道具'], progress: ['Floors & Tower', '层数和塔'], faq: ['Questions', '常见问题'],
   },
   ui: {
     menu: ['Menu', '菜单'], play: ['Play on Roblox', '去 Roblox 玩'], group: ['Our Roblox group', 'Roblox 群'],
     onMap: ['Show on map', '在地图上看'], how: ['How to play', '怎么玩'], reward: ['What you get', '给什么'], tips: ['Tips', '小窍门'], more: ['Read the guide', '看攻略'],
     daily: ['Once a day', '一天一次'], half: ['Every 30 minutes', '每 30 分钟一次'], nightOnly: ['Every 30 minutes, at night', '每 30 分钟一次，只在夜里'],
-    all: ['All', '全部'], search: ['Search a pet by name', '按名字找宠物'], none: ['No pet matches. Try another name.', '没有对得上的宠物，换个名字试试。'],
+    get: ['How to get it', '怎么弄到'], from: ['From', '从哪来'], all: ['All', '全部'], search: ['Search a pet by name', '按名字找宠物'], none: ['No pet matches. Try another name.', '没有对得上的宠物，换个名字试试。'],
     show: ['Show', '显示'], close: ['Close', '关闭'],
   },
   home: {
@@ -192,11 +192,18 @@ window.TXT = {
       [['Hunter’s Bounty', '猎人的点名'], ['Item_BossPart_TRex', 'Item_BossPart_Shark', 'Item_BossPart_Phoenix'], ['2 bone shards and one drop from each of the 3 bosses he names', '2 块骨片，加上他点名的 3 只首领各一样信物'], ['2 Pool Tickets, as often as you like. The three names are different for everyone; missing one, trade for it. One free swap a day.', '2 张抽卡券，可以一直做。每个人被点的三只都不一样，缺哪样可以找人换。每天能免费换一组。']],
       [['Season Bounties', '四季悬赏'], ['Item_SeasonPart_Spring', 'Item_SeasonPart_Summer', 'Item_SeasonPart_Autumn', 'Item_SeasonPart_Winter'], ['3 bone shards and 5 of that season’s item', '3 块骨片，加上 5 个当季的东西'], ['That season’s pet, 2× your strongest normal pet. Each once, can’t be traded.', '那个季节的宠物，是你最强普通宠物的 2 倍。每只一次，不能交易。']],
     ],
-    seasonT: ['How to get season items', '四季的东西怎么来'],
-    seasonP: ['Beat a World Boss while the right weather is happening. If the weather comes at any time between your first hit and its defeat, you get one. You can also trade for them.', '在对的天气里打赢世界首领。从你第一下打中到它倒下，中间下过就算，给一个。也可以找人换。'],
+    seasonT: ['The four season pets', '四只季节宠怎么换'],
+    seasonP: ['Finish the hunter’s Welcome Gift first. After that, do the four in any order and hand them in at any time of year.', '先做完「猎人的见面礼」。之后四只先换哪只都行，什么季节都能去交。'],
+    seasonHowT: ['How season items drop', '季节道具怎么掉'],
+    seasonHow: [
+      ['Any World Boss drops one if that season’s weather comes at any time between your first hit and its defeat. One per fight at most.', '随便哪只世界首领都行：从你第一下打中到它倒下，中间下过那一季的天气，就掉 1 个。一场最多 1 个。'],
+      ['A season lasts 2.5 hours, so all four go by in 10. The weather comes about every 10 minutes and lasts around 2.', '一季 2.5 小时，10 小时轮完一圈。那种天气大约 10 分钟来一次，一次 2 分钟左右。'],
+      ['A boss stays for 10 minutes. Wait for the weather, then start hitting. When it counts, the boss’s health bar says so.', '首领会留 10 分钟，等天气来了再动手最稳。算数的时候，首领血条上会写出来。'],
+      ['Missing some? Season items can be traded. Bone shards can’t: every World Boss you beat gives 1.', '差几个可以找别的玩家换。首领骨片不能换，每赢一只世界首领给 1 块。'],
+    ],
     season: [
-      ['Spring', 'Item_SeasonPart_Spring', ['Rain in spring', '春天下雨'], 'Quest_SpringMoth'], ['Summer', 'Item_SeasonPart_Summer', ['Thunderstorm in summer', '夏天打雷'], 'Quest_SummerCroc'],
-      ['Autumn', 'Item_SeasonPart_Autumn', ['Rain in autumn', '秋天下雨'], 'Quest_AutumnDeer'], ['Winter', 'Item_SeasonPart_Winter', ['Snow in winter', '冬天下雪'], 'Quest_WinterLynx'],
+      ['Spring', ['Rain in spring', '春天下雨']], ['Summer', ['Thunderstorm in summer', '夏天打雷']],
+      ['Autumn', ['Rain in autumn', '秋天下雨']], ['Winter', ['Snow in winter', '冬天下雪']],
     ],
     dodges: {
       CaveBear: [['Get out of the circle.', '跑出圆圈。'], ['Step sideways, out of the cone.', '往旁边走，离开扇形。'], ['Three rings blow up in turn. Step into the one that just went off.', '三圈轮流炸，炸完哪圈就站进哪圈。']],
@@ -234,6 +241,32 @@ window.TXT = {
     ],
     pity: ['guaranteed within {1}', '{1} 抽以内必出'],
     poolP: ['Pool pets can be traded, giants can’t. A pity pet comes in its base form. Hatch Luck doesn’t change which pet you get here; Mutation Luck makes mutated ones more likely.', '卡池的宠物能交易，巨型不能。保底给的是基础形态。抽卡幸运在这里不管用，变异幸运能让它更容易带变异。'],
+  },
+  items: {
+    title: ['Items', '道具'],
+    lead: ['What each item is for, and every way to get it.', '每样东西有什么用，从哪里来。'],
+    list: [
+      ['food', ['ic-Item_Food_T5'], ['Pet food', '宠物食物'], ['Levels up your pets.', '喂给宠物升级。'],
+        [['Monsters on your plot', '领地里打怪'], ['World Bosses', '世界首领'], ['Side quests', '小任务'], ['Endless Tower runs', '打无尽塔'], ['Daily Check-in, day 3', '每日签到第 3 天'], ['Index rewards', '图鉴奖励']]],
+      ['book', ['ic-SkillBook'], ['Skill books', '技能书'], ['Teach your pets skills. Three of the same merge into a better one.', '教宠物技能。三本一样的能合成一本更好的。'],
+        [['Monsters on your plot', '领地里打怪'], ['World Bosses: 2 every time', '世界首领：每赢一只给 2 本'], ['Wild chests', '野外宝箱'], ['Endless Tower', '无尽塔'], ['Some side quests', '一部分小任务']]],
+      ['essence', ['Item_SkillXp_S', 'Item_SkillXp_M', 'Item_SkillXp_L'], ['Skill Essence', '技能精华'], ['Levels up the skill bound to a pet.', '给宠物的绑定技能涨熟练度。'],
+        [['Wild chests', '野外宝箱'], ['World Bosses', '世界首领'], ['Side quests', '小任务'], ['Strength Tester, first time at each mark', '测力机，每格头一次打到'], ['Endless Tower runs', '打无尽塔'], ['Daily Check-in, day 1', '每日签到第 1 天'], ['Index rewards', '图鉴奖励']]],
+      ['ticket', ['Item_Ticket_Pool'], ['Pool Ticket', '抽卡券'], ['One free summon at the Diamond Pool.', '在钻石池抽一次，不花钻石。'],
+        [['Hunter’s Bounty: 2 each time', '猎人的点名：每次 2 张'], ['Daily Check-in, day 5: 2', '每日签到第 5 天：2 张'], ['Endless Tower boss floors, first clear each season', '无尽塔首领层，每期头一次打过'], ['Wild chests. The Diamond Chest always has one', '野外宝箱，钻石箱一定有 1 张'], ['Beat 30 World Bosses: 5, once', '一共打赢 30 只世界首领：5 张，只有一次'], ['Index rewards', '图鉴奖励'], ['World Bosses, small chance', '世界首领，小概率']]],
+      ['emblem', ['Item_Emblem_Boss'], ['Boss Emblem', '首领徽记'], ['One summon at the Boss Pool.', '在首领池抽一次。'],
+        [['World Bosses: 1 every time, sometimes 2', '世界首领：每赢一只给 1 个，有时 2 个'], ['Endless Tower boss floors, first clear each season', '无尽塔首领层，每期头一次打过']]],
+      ['tower', ['Item_Ticket_Tower'], ['Tower Ticket', '塔门票'], ['One more Endless Tower run after your 3 free ones.', '每天 3 次免费的用完以后，再打一次无尽塔。'],
+        [['World Bosses, by chance', '世界首领，看运气'], ['Wild chests, by chance. Better chests, better odds', '野外宝箱，看运气，箱子越好越容易出'], ['Endless Tower runs, by chance', '打无尽塔，看运气']]],
+      ['bone', ['Item_Quest_BossBone'], ['Boss Bone Shard', '首领骨片'], ['Hand it to the Boss Hunter. Can’t be traded.', '交给首领猎人，换宠物和抽卡券。不能交易。'],
+        [['World Bosses: 1 every time', '世界首领：每赢一只给 1 块']]],
+      ['part', ['Item_BossPart_TRex', 'Item_BossPart_Shark', 'Item_BossPart_Phoenix', 'Item_BossPart_FrostDragon'], ['Boss drops (12 kinds)', '首领信物（12 种）'], ['The Boss Hunter asks for three at a time. Can be traded.', '首领猎人一次点名要三种。能交易。'],
+        [['Each boss drops its own: 1 every time', '哪只首领掉哪一种，每赢一次给 1 个'], ['Trade with other players', '跟别的玩家换']]],
+      ['season', ['Item_SeasonPart_Spring', 'Item_SeasonPart_Summer', 'Item_SeasonPart_Autumn', 'Item_SeasonPart_Winter'], ['Season items (4 kinds)', '季节道具（4 种）'], ['Five of one kind and 3 Boss Bone Shards get you that season’s pet. Can be traded.', '同一种 5 个，加 3 块首领骨片，换那一季的宠物。能交易。'],
+        [['World Bosses, in that season’s weather: rain in spring, thunderstorm in summer, rain in autumn, snow in winter', '在那一季的天气里打世界首领：春天下雨、夏天打雷、秋天下雨、冬天下雪'], ['Trade with other players', '跟别的玩家换']]],
+      ['egg', ['Item_Egg_Lucky', 'Item_Egg_Golden', 'Item_Egg_Diamond', 'Item_Egg_Lava'], ['Wild eggs (8 kinds)', '野外蛋（8 种）'], ['Open one to hatch a pet. It can come from up to 5 floors ahead of you.', '打开抽一只宠物，可能抽到比你现在高 5 层以内的。'],
+        [['Around the island, first come first served. The good ones are hidden', '岛上到处有，先到先得，好的藏得深'], ['The egg side quest, one a day', '偷蛋的小任务，每天一颗'], ['World Bosses. With 3 or more players fighting, everyone gets a Lucky Egg', '世界首领。3 个人以上一起打赢，每人一定有一颗幸运蛋'], ['Daily Check-in, days 2, 4, 6 and 7', '每日签到第 2、4、6、7 天'], ['Index rewards', '图鉴奖励'], ['Endless Tower runs, by chance (Lucky Egg)', '打无尽塔，看运气（幸运蛋）']]],
+    ],
   },
 
   progress: {

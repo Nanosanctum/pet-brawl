@@ -136,12 +136,15 @@
       <h3 style="margin-top:26px">${t(B.luckT)}</h3><div class="chips">${D.bossLoot.chance.map(([i, w]) => `<span class="chip">${img(i)}${t(D.items[i])} ${w / 10}%</span>`).join('')}</div><p>${t(B.pityP)} ${t(B.tradeP)}</p></section>
     <section class="band sand"><h2>${t(B.killT)}</h2><div class="grid">${B.kills.map(([n, p, w]) => `<div class="box row" style="align-items:center">${img('pet-' + p, 'tile').replace('<img', '<img width="104" height="104"')}<div><div class="big" style="font-size:44px;line-height:1">${n}</div><p>${t(w)}</p></div></div>`).join('')}</div><p style="margin:16px 0 0">${t(B.killP)}</p></section>
     <section class="band" id="hunter"><h2>${t(B.hunterT)}</h2><p>${t(B.hunterP)} <a class="link" href="#map-hunter">${t(U.onMap)}</a></p><div class="grid">${B.hunter.map(([n, pics, need, get]) => `<div class="box"><h3>${t(n)}</h3><div class="pics">${pics.map(i => img(i)).join('')}</div><p style="margin-top:8px"><b>${t(need)}</b></p><p style="margin:0">${t(get)}</p></div>`).join('')}</div>
-      <h3 style="margin-top:32px">${t(B.seasonT)}</h3><p>${t(B.seasonP)}</p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">${B.season.map(([s, i, w, p]) => `<div class="box" style="text-align:center"><div class="row" style="justify-content:center;align-items:center">${img(i, 'ic')}${img('pet-' + p, 'tile').replace('<img', '<img width="110" height="110"')}</div><h3 style="margin-top:8px">${t(D.items[i])}</h3><p style="margin:0 auto">${t(w)}<br><b>${nm(D.pets.find(x => x.id === p))}</b></p></div>`).join('')}</div></section>`;
+      <h3 style="margin-top:32px" id="season">${t(B.seasonT)}</h3><p>${t(B.seasonP)}</p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">${B.season.map(([s, w]) => { const c = D.seasonCost[s]; return `<div class="box" style="text-align:center">${img('pet-' + c.pet, 'tile').replace('<img', '<img width="110" height="110" style="margin:0 auto"')}<h3 style="margin-top:8px">${nm(D.pets.find(x => x.id === c.pet))}</h3><div class="chips" style="justify-content:center;margin:10px 0">${costOf(s)}</div><p class="small" style="margin:0 auto">${t(D.items[c.cost[0][0]])}${L === 'zh' ? '：' : ': '}${t(w)}</p></div>`; }).join('')}</div>
+      <h3 style="margin-top:32px">${t(B.seasonHowT)}</h3><ul style="padding-left:20px;list-style:disc">${B.seasonHow.map(x => `<li>${t(x)}</li>`).join('')}</ul><p><a class="link" href="#items">${t(X.items.lead)}</a></p></section>`;
   };
   const rar = Object.fromEntries(D.rarities.map(r => [r.id, r]));
+  const HOW = { spring: 'season', summer: 'season', autumn: 'season', winter: 'season', fusion: 'secrets', moon: 'secrets', side: 'quests', kills100: 'bosses', kills250: 'bosses' };
+  const costOf = s => D.seasonCost[s].cost.map(([i, n]) => `<span class="chip">${img(i)}${t(D.items[i])} ×${n}</span>`).join('');
   const petCard = p => {
     const P = X.pets, r = rar[p.r], sp = 'src' in p;
-    return `<article class="pet${p.giant ? ' g' : ''}" style="--c:${sp ? '#ffe58a' : r.c}"><div class="pic">${img('pet-' + p.id)}</div><div><h3>${nm(p)}</h3>${sp ? `<p class="r">${t(P.src[p.src])}</p><p>${t(P.mult, p.mult)}</p>` : `<p class="r">${nm(r)}</p><p>${t(P.floor, p.floor)}${sep()}${t(P.odds, num(p.odds))}</p><p>${t(P.atk, num(p.atk))}</p>`}<p class="small">${p.s[L === 'zh' ? 1 : 0]}</p></div></article>`;
+    return `<article class="pet${p.giant ? ' g' : ''}" style="--c:${sp ? '#ffe58a' : r.c}"><div class="pic">${img('pet-' + p.id)}</div><div><h3>${nm(p)}</h3>${sp ? `<p class="r">${t(P.src[p.src])}</p><p>${t(P.mult, p.mult)}</p>${HOW[p.src] === 'season' ? `<div class="chips" style="margin:8px 0">${costOf(p.src[0].toUpperCase() + p.src.slice(1))}</div>` : ''}${HOW[p.src] ? `<p><a class="link" href="#${HOW[p.src]}">${t(U.get)}</a></p>` : ''}` : `<p class="r">${nm(r)}</p><p>${t(P.floor, p.floor)}${sep()}${t(P.odds, num(p.odds))}</p><p>${t(P.atk, num(p.atk))}</p>`}<p class="small">${p.s[L === 'zh' ? 1 : 0]}</p></div></article>`;
   };
   const petGrid = () => {
     const q = query.trim().toLowerCase(), hit = p => !q || p.en.toLowerCase().includes(q) || p.zh.includes(q);
@@ -155,6 +158,10 @@
     <section class="band" style="background:var(--sky)"><h2>${t(P.poolT)}</h2><div class="duo" style="align-items:start">${P.pools.map(([k, n, c]) => { const o = D.pool[k], sum = o.drops.reduce((s, d) => s + d[1], 0) , pity = Object.fromEntries(o.pity), row = (id, pc, py) => `<tr><td><span class="row" style="align-items:center;gap:8px">${img('pet-' + id).replace('<img', '<img width="40" height="40"')}${nm(by(id))}</span></td><td>${pc}</td><td>${py ? t(P.pity, py) : ''}</td></tr>`;
       return `<div class="box"><h3>${t(n)}</h3><p>${t(c)}</p><table>${row(o.top, (100 / o.topOdds).toFixed(2) + '%', o.topPity)}${[...o.drops].reverse().map(([id, w]) => row(id, +(w / sum * 100).toFixed(1) + '%', pity[id])).join('')}</table></div>`; }).join('')}</div><p style="margin:18px 0 0">${t(P.poolP)}</p></section>`;
   };
+  const items = () => {
+    const I = X.items;
+    return head('items', 'sand', 'Pool_Bison') + `<section class="band"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">${I.list.map(([id, pics, n, use, from]) => `<article class="box" id="item-${id}"><div class="pics">${pics.map(i => img(i)).join('')}</div><h3 style="margin-top:8px">${t(n)}</h3><p>${t(use)}</p><p style="margin:0"><b>${t(U.from)}</b></p><ul style="margin:4px 0 0;padding-left:20px;list-style:disc">${from.map(f => `<li>${t(f)}</li>`).join('')}</ul>${id === 'season' || id === 'bone' || id === 'part' ? `<p style="margin:10px 0 0"><a class="link" href="#${id === 'season' ? 'season' : 'hunter'}">${t(X.bosses.hunterT)}</a></p>` : ''}</article>`).join('')}</div></section>`;
+  };
   const progress = () => {
     const G = X.progress, C = G.cols, tb = a => `<table><thead><tr><th>${t(C.n)}</th><th>${t(C.gold)}</th><th>${t(C.dmg)}</th><th>${t(C.dia)}</th></tr></thead><tbody>${a.map(f => `<tr><td><b>${f.n}</b>${nm(f)}</td><td>${num(f.gold)}</td><td>${num(f.dmg)}</td><td>${num(f.dia)}</td></tr>`).join('')}</tbody></table>`;
     return head('progress', 'stone', 'Pool_Bison') + `
@@ -167,7 +174,7 @@
 
   const faq = () => head('faq', 'pink', 'Group_ClubCorgi')  + `<section class="band">${X.faq.list.map(([q, a]) => `<details open><summary>${t(q)}</summary><p>${t(a, at(R.dayEnd(now())))}</p></details>`).join('')}</section>`;
 
-  const PAGES = { home, start, map, quests, secrets, bosses, pets, progress, faq };
+  const PAGES = { home, start, map, quests, secrets, bosses, pets, items, progress, faq };
   X.faq.lead = ['Short answers to what players ask most.', '玩家问得最多的，简单说清楚。'];
   let cur = '';
   const where = () => {
@@ -176,7 +183,8 @@
     if (a === 'quest') return ['quests', h];
     if (a === 'boss') return ['bosses', h];
     if (h === 'tower') return ['progress', h];
-    if (h === 'hunter') return ['bosses', h];
+    if (a === 'item') return ['items', h];
+    if (h === 'hunter' || h === 'season') return ['bosses', h];
     return [PAGES[h] ? h : 'home', ''];
   };
   const chrome = () => {
@@ -197,7 +205,7 @@
     for (const e of document.querySelectorAll('[data-until]')) e.textContent = left(e.dataset.until - now());
     const k = redrawAt(); if (k === stamp) return; stamp = k;
     if (cur === 'home') { $('live').innerHTML = liveBox(); $('now').className = `band stud ${sky()}`; }
-    else if (cur !== 'pets' && cur !== 'progress' && cur !== 'start') draw(true);
+    else if (cur !== 'pets' && cur !== 'items' && cur !== 'progress' && cur !== 'start') draw(true);
   }, 1000);
 
   addEventListener('hashchange', () => draw());
