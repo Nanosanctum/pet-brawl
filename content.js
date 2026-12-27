@@ -4,7 +4,7 @@ window.TXT = {
     secrets: ['Secrets', '隐藏任务'], bosses: ['World Bosses', '世界首领'], pets: ['Pets', '宠物'], items: ['Items', '道具'], progress: ['Floors & Tower', '层数和塔'], faq: ['Questions', '常见问题'],
   },
   ui: {
-    menu: ['Menu', '菜单'], play: ['Play on Roblox', '去 Roblox 玩'], group: ['Our Roblox group', 'Roblox 群'],
+    menu: ['Menu', '菜单'], play: ['Play on Roblox', '去 Roblox 玩'], group: ['Our Roblox group', 'Roblox 群'], youtube: ['Watch on YouTube', '去 YouTube 看'],
     onMap: ['Show on map', '在地图上看'], how: ['How to play', '怎么玩'], reward: ['What you get', '给什么'], tips: ['Tips', '小窍门'], more: ['Read the guide', '看攻略'],
     daily: ['Once a day', '一天一次'], half: ['Every 30 minutes', '每 30 分钟一次'], nightOnly: ['Every 30 minutes, at night', '每 30 分钟一次，只在夜里'],
     get: ['How to get it', '怎么弄到'], from: ['From', '从哪来'], all: ['All', '全部'], search: ['Search a pet by name', '按名字找宠物'], none: ['No pet matches. Try another name.', '没有对得上的宠物，换个名字试试。'],
@@ -22,6 +22,8 @@ window.TXT = {
     ],
     secretT: ['Some things we won’t explain', '有些事我们不会说破'],
     secretP: ['There are hidden quests on the island. We’ll tell you they exist, and give you one clue each.', '岛上藏着隐藏任务。我们只告诉你有这回事，每个给一句线索。'],
+    videoT: ['Rather watch?', '想看视频？'],
+    videoP: ['The trailer and three guides, each a minute or less.', '宣传片和三条教程，每条都不超过一分钟，英文配音。'],
     mapT: ['Know the island', '认认路'],
     mapP: ['Every boss spot and side quest, on a map drawn from the real island.', '每只首领、每个小任务在哪，都标在按真岛画的地图上。'],
   },

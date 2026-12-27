@@ -1,6 +1,6 @@
 {
   const D = window.PB, X = window.TXT, R = window.Rules;
-  const PLAY = 'https://www.roblox.com/games/136794515472848', GROUP = 'https://www.roblox.com/communities/817442646';
+  const PLAY = 'https://www.roblox.com/games/136794515472848', GROUP = 'https://www.roblox.com/communities/817442646', TUBE = 'https://www.youtube.com/@PetBrawlGame';
   const $ = id => document.getElementById(id), page = $('page');
   const store = { get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { } } };
   let L = store.get('pb-lang') ?? (/^zh/i.test(navigator.language || '') ? 'zh' : 'en');
@@ -55,6 +55,7 @@
       <div class="btns"><a class="btn" href="${PLAY}">${t(U.play)}</a><a class="btn w" href="#start">${t(X.nav.start)}</a></div></div></section>
     <section class="band stud ${sky()}" id="now"><h2>${t(H.now)}</h2><div id="live">${liveBox()}</div><p class="note" style="margin:16px 0 0">${t(H.nowNote)}</p></section>
     <section class="band"><h2>${t(H.guides)}</h2><div class="grid">${H.cards.map(([k, a, n, p]) => `<a class="box card" href="#${k}">${img(a)}<div><h3>${t(n)}</h3><p>${t(p)}</p></div></a>`).join('')}</div></section>
+    <section class="band sand"><div class="duo"><div><h2>${t(H.videoT)}</h2><p>${t(H.videoP)}</p><div class="btns"><a class="btn w" href="${TUBE}">${t(U.youtube)}</a></div></div><a class="shot" href="${TUBE}" aria-label="${t(U.youtube)}">${img('art-youtube')}</a></div></section>
     <section class="band sea"><div class="duo"><div><h2>${t(H.mapT)}</h2><p>${t(H.mapP)}</p><div class="btns"><a class="btn y" href="#map">${t(X.map.title)}</a></div></div><a href="#map" aria-label="${t(X.map.title)}">${img('map')}</a></div></section>
     <section class="band stud wood"><div class="duo"><div class="row" style="justify-content:center;gap:0">${img('hero-Giant_MoonHound')}${img('hero-Quest_SeasonGargoyle')}</div><div><h2>${t(H.secretT)}</h2><p>${t(H.secretP)}</p><div class="btns"><a class="btn y" href="#secrets">${t(X.nav.secrets)}</a></div></div></div></section>`;
   };
@@ -192,7 +193,7 @@
     const links = k => Object.entries(X.nav).map(([i, n]) => `<a href="#${i}"${k && i === cur ? ' aria-current="page"' : ''}>${t(n)}</a>`);
     $('nav').innerHTML = links(true).slice(1).join('');
     $('lang').textContent = L === 'zh' ? 'English' : '中文'; $('menu').textContent = t(U.menu);
-    $('foot').innerHTML = `<ul>${links(false).map(x => `<li>${x}</li>`).join('')}<li><a href="${PLAY}">${t(U.play)}</a></li><li><a href="${GROUP}">${t(U.group)}</a></li></ul><p>${t(X.foot)}</p>`;
+    $('foot').innerHTML = `<ul>${links(false).map(x => `<li>${x}</li>`).join('')}<li><a href="${PLAY}">${t(U.play)}</a></li><li><a href="${GROUP}">${t(U.group)}</a></li><li><a href="${TUBE}">YouTube</a></li></ul><p>${t(X.foot)}</p>`;
     $('nav').classList.remove('open'); $('menu').setAttribute('aria-expanded', 'false');
   };
   const draw = keep => {
