@@ -113,7 +113,7 @@
     const Q = X.quests, one = q => `<article class="quest" id="quest-${q.id}"><div>${img('quest-' + q.id)}</div><div><h3>${t(q.n)}</h3><span class="when">${t(U[q.when])}</span>
       <p style="margin:0">${t(q.where)}${dot()}<a class="link" href="#map-${q.id}">${t(U.onMap)}</a></p>
       <ol>${q.how.map(h => `<li>${t(h)}</li>`).join('')}</ol><p class="tip">${t(q.tip)}</p>${q.extra ? `<p><b>${t(V.egg)}${L === 'zh' ? '：' : ': '}</b>${t(D.items[egg()])}${sep()}${t(V.guard)}${gap()}${beast()}${L === 'zh' ? '。' : '.'}</p>` : ''}${reward(q.side)}</div></article>`;
-    return head('quests', 'sand', 'RuneCarvedBull') + `<section class="band"><p>${t(Q.note)}</p>
+    return head('quests', 'sand', 'RuneCarvedBull') + `<section class="band"><p class="tip">${t(Q.guide)} <a class="link" href="#map-guide">${t(U.onMap)}</a></p><p>${t(Q.note)}</p>
       <h2 style="margin-top:26px">${t(Q.halfT)}</h2><p><b>${t(V.half)} ${until((R.half(now()) + 1) * 1800, '')}</b></p>${Q.list.filter(q => q.when !== 'daily').map(one).join('')}
       <h2 style="margin-top:44px">${t(Q.dayT)}</h2><p><b>${t(V.reset)} ${until(R.dayEnd(now()), '')}</b></p>${Q.list.filter(q => q.when === 'daily').map(one).join('')}
       <div class="box row sand" style="align-items:center;margin-top:18px">${img('pet-Quest_ToyMammoth', 'ic')}<p>${t(Q.mammoth)}</p></div></section>`;
