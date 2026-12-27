@@ -80,7 +80,7 @@ window.TXT = {
     groupT: ['A free pet for joining our group', '加群送一只宠物'],
     groupP: ['Join the NanoSanctum Games group on Roblox, then open the blue gift box by your plot gate (floor 2 and up). You get Club Corgi, as strong as your strongest normal pet, and +100% Luck for 15 minutes. Once per player. Club Corgi can’t be traded.', '在 Roblox 加入 NanoSanctum Games 群，再打开自己领地门口的蓝色礼盒（第 2 层开始有）。送你一只团宠柯基，和你最强的普通宠物一样强，还有 15 分钟的幸运 +100%。每人一次，团宠柯基不能交易。'],
     chestT: ['Chests around the island', '野外宝箱'],
-    chestP: ['Every 10 minutes, 12 chests and 4 wild eggs appear around the island. First come, first served, up to 6 chests each. The harder a spot is to reach, the better what’s in it.', '每 10 分钟，岛上刷出 12 个宝箱和 4 颗野外蛋。谁先到归谁，每人每轮最多开 6 个。越难找的地方，东西越好。'],
+    chestP: ['Every 10 minutes, 12 chests and 4 wild eggs appear around the island. First come, first served. The harder a spot is to reach, the better what’s in it.', '每 10 分钟，岛上刷出 12 个宝箱和 4 颗野外蛋。谁先到归谁。越难找的地方，东西越好。'],
     zones: [[['Beach', '海滩'], 'Gold'], [['Meadow', '草地'], 'RollSpeed'], [['Dirt Hills', '土坡'], 'ItemDrop'], [['Stone Area', '石区'], 'Diamond'], [['Giant Tree', '巨树'], 'Luck'], [['Volcano', '火山'], 'Damage']],
     zoneP: ['Each chest also gives +10% of something for 30 minutes, up to 10 stacks. What it is depends on where the chest was. The rare Diamond Chest gives a random one for a full hour, and you can spot it by its pillar of light:', '每开一个还加 10% 的增益，30 分钟，最多叠 10 层。加什么看箱子在哪。少见的钻石箱随机给一种，整整一小时，立着光柱的就是：'],
     eggT: ['Eggs you can find', '捡得到的蛋'],
