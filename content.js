@@ -307,6 +307,7 @@ window.TXT = {
       [['My pets stopped fighting. Why?', '宠物不打怪了，怎么回事？'], ['On your plot, stand still for 3 seconds. If you left your plot, they follow you unless you press Guard first. If a boss hit you, wait a moment.', '在自己领地上站定 3 秒。出门前没点「驻守」的话，它们会跟着你走。要是刚被首领打中，等一会儿就好。']],
       [['My bag is full. What now?', '背包满了怎么办？'], ['You have 100 pet slots. Feed the spares to your main pet, or merge sets of three. Auto hatching carries on once there’s room.', '宠物最多放 100 格。多余的喂给主力，或者三只合一只。腾出地方以后会接着自动抽。']],
       [['The game is slow on my phone.', '手机上有点卡。'], ['Open Settings and lower the graphics. Rewards don’t change with graphics.', '打开设置，把画质调低。画质不影响任何奖励。']],
+      [['Can I save battery while my pets fight?', '想省电挂机怎么办？'], ['Open Settings and press Start on Battery Saver. The screen goes black, and your pets keep fighting and earning. Tap the screen now and then: Roblox disconnects you after 20 minutes without a touch.', '打开设置，在「极简模式」点「开始」。屏幕全黑省电，打怪赚钱照常。隔一会儿点一下屏幕，20 分钟不碰会掉线。']],
       [['When do daily things reset?', '每天的东西几点刷新？'], ['At 00:00 UTC. That’s {1} where you are.', 'UTC 零点，也就是你那里的 {1}。']],
     ],
   },
