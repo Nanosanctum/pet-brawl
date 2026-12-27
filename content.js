@@ -101,7 +101,7 @@ window.TXT = {
       { id: 'merge', x: -396, z: -2836, n: ['Merge stand', '合成台'], p: ['Three of the same pet become one stronger pet. Also merges skill books. Opens at floor 5.', '三只一样的宠物合成一只更强的，技能书也在这里合。第 5 层打开。'] },
       { id: 'pool', x: -231, z: -2931, n: ['Pools', '卡池'], p: ['Summon special pets with Diamonds or Boss Emblems. Opens at Rank 10.', '用钻石或首领徽记召唤特殊宠物。段位 10 级打开。'] },
       { id: 'cannon', x: -133, z: -2836, n: ['Cannon to Challenge Island', '去挑战岛的大炮'], p: ['Shoots you up to the Endless Tower. You need Rank 10.', '一炮送你上去打无尽塔。要段位 10 级。'] },
-      { id: 'guide', x: -176, z: -2826, n: ['Side Quests guide', '小任务向导'], p: ['Shows which side quests are open. Press Guide Me and follow the arrow. He stands by the path to the cannon.', '看现在有哪些小任务能做。按「带我去」，跟着箭头走。他站在去大炮的路边。'] },
+      { id: 'guide', x: -176, z: -2826, n: ['Side Quests guide', '小任务向导'], p: ['Shows which side quests are open. Press Guide Me and follow the dashed line on the ground. He stands by the path to the cannon.', '看现在有哪些小任务能做。按「带我去」，跟着地上的虚线走。他站在去大炮的路边。'] },
       { id: 'hunter', x: -94, z: -2797, n: ['Boss Hunter', '首领猎人'], p: ['Trades boss drops for pets and tickets. He stands on a ledge at the foot of the volcano.', '拿首领掉的东西换宠物和抽卡券。他站在火山脚下的石台上。'] },
     ],
     island: [
@@ -114,7 +114,7 @@ window.TXT = {
     title: ['Side quests', '小任务'],
     lead: ['Thirteen little games around the island. Five come back every half hour, eight once a day at 00:00 UTC. Play again as often as you like, but only the first win pays.', '岛上有十三个小游戏。五个每半小时一轮，八个一天一次，UTC 零点换新。想玩几次都行，头一次赢才给东西。'],
     note: ['“Min of idling” means what your own team earns in that time, so it grows with you. Skill books and pet food can be traded; essence, eggs and boosts can’t.', '「几分钟的挂机金币」按你自己队伍赚的算，你越强给得越多。技能书和宠物食物可以交易，精华、蛋和增益不能。'],
-    guide: ['Can’t find one? Talk to the guide by the path to the cannon, or tap Side Quests in your Daily panel. Press Guide Me and an arrow leads you there.', '找不到地方？去大炮路边找小任务向导，或者点「每日」面板上的「小任务」。按「带我去」，箭头一路领你到跟前。'],
+    guide: ['Can’t find one? Talk to the guide by the path to the cannon, or tap Side Quests in your Daily panel. Press Guide Me and a dashed line on the ground leads you there. On Challenge Island, follow the arrow.', '找不到地方？去大炮路边找小任务向导，或者点「每日」面板上的「小任务」。按「带我去」，地上的虚线一路领你到跟前。挑战岛上是跟着箭头走。'],
     halfT: ['Every half hour', '半小时一轮'], dayT: ['Once a day', '一天一次'],
     mammoth: ['The Toy Train Mammoth is as strong as your strongest normal pet and only comes from the last three quests. It can’t be traded, but three of them merge like any other pet.', '玩具火车猛犸和你最强的普通宠物一样强，只有最后三个小任务送。不能交易，但攒够三只一样能合成。'],
     list: [
