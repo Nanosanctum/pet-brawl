@@ -67,14 +67,14 @@ window.TXT = {
     awayT: ['When you want to go out, or go offline', '想出门，或者想下线'],
     away: [
       [['Guard', '驻守'], ['From floor 2, press Guard and your pets keep fighting at home while you explore. Press Follow to call them back for a boss.', '第 2 层开始，点「驻守」，宠物在家接着打，你出去逛。要打首领时点「跟随」叫回来。']],
-      [['Ride', '骑宠物'], ['From floor 9, press Q outside your plot. You move 1.5× as fast. Any pet you’ve collected can be your mount: choose it in the Index.', '第 9 层开始，出了领地按 Q 就能骑，跑得快 1.5 倍。收集过的宠物都能骑，在图鉴里挑。']],
+      [['Ride', '骑宠物'], ['From floor 2, press Q outside your plot. You move 1.5× as fast. Any pet you’ve collected can be your mount: choose it in the Index.', '第 2 层开始，出了领地按 Q 就能骑，跑得快 1.5 倍。收集过的宠物都能骑，在图鉴里挑。']],
       [['Offline', '离线'], ['Your pets keep earning at 10% speed for up to 4 hours a day. The Offline Reserve talent adds up to 2.5 more.', '下线后宠物按一成的速度接着赚，每天最多 4 小时。天赋「离线储备」最多再加 2.5 小时。']],
       [['Double time', '双倍时间'], ['The first 12 hours you’re online each day pay double Coins, Diamonds and drops.', '每天在线的头 12 小时，金币、钻石、掉落都是双倍。']],
     ],
     opensT: ['What opens on which floor', '哪一层打开什么'],
     opens: [
-      [1, ['Hatching, Backpack, Index, codes', '抽卡、背包、图鉴、兑换码']], [2, ['Guard mode, the group gift', '驻守、加群礼物']], [3, ['Rank, talents, trading', '段位、天赋、交易']],
-      [4, ['Rebirth', '转生']], [5, ['Merging', '合成']], [6, ['Daily quests and check-in', '每日任务和签到']], [8, ['Dice upgrades', '升级骰子']], [9, ['Riding your pets', '骑宠物']], [10, ['Shop and stats', '商店和数据']],
+      [1, ['Hatching, Backpack, Index, codes', '抽卡、背包、图鉴、兑换码']], [2, ['Riding your pets, Guard mode, the group gift', '骑宠物、驻守、加群礼物']], [3, ['Rank, talents, trading', '段位、天赋、交易']],
+      [4, ['Rebirth', '转生']], [5, ['Merging', '合成']], [6, ['Daily quests and check-in', '每日任务和签到']], [8, ['Dice upgrades', '升级骰子']], [10, ['Shop and stats', '商店和数据']],
     ],
     opensNote: ['Challenge Island and the Endless Tower need Rank 10, not a floor. The summon Pools open at Rank 10 too, or with your first Boss Emblem.', '挑战岛和无尽塔看的是段位，要 10 级。卡池也是段位 10 级打开，或者拿到第一个首领徽记就开。'],
     groupT: ['A free pet for joining our group', '加群送一只宠物'],
