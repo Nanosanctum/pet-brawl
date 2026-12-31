@@ -180,7 +180,7 @@ window.TXT = {
       ['Item_SkillXp_L', ['Skill Essence (L)', '技能精华（大）'], '×8'], ['Item_SkillXp_M', ['Skill Essence (M)', '技能精华（中）'], '×4'], ['ic-Item_Food_T5', ['Pet food', '宠物食物'], '×5'], ['Item_Quest_BossBone', ['Boss Bone Shard', '首领骨片'], '×1'],
       ['ic-Star', ['That boss’s own drop', '这只首领自己的信物'], '×1'],
     ],
-    lootP: ['Plus Coins, 8% of your floor’s daily Diamonds, and +30% to a random stat for an hour. Once per boss, per player.', '另外还有金币、你这一层每日钻石的 8%，以及随机一项 +30%，一小时。每只每人只算一次。'],
+    lootP: ['Plus Coins, at least 8% of your floor’s daily Diamonds, and +30% to a random stat for an hour. Once per boss, per player.', '另外还有金币、钻石（至少是你这一层每日钻石的 8%），以及随机一项 +30%，一小时。每只每人只算一次。'],
     luckT: ['And if you’re lucky', '运气好还有'],
     tradeP: ['Boss drops, pet food and skill books can be traded. Bone shards, essence, emblems, tickets and eggs can’t.', '首领的信物、宠物食物、技能书可以交易。骨片、精华、徽记、票和蛋不能。'],
     pityP: ['Forty bosses without a Lava Egg or better, and the next one is guaranteed.', '连打四十只都没出熔岩蛋或更好的，下一只一定出。'],
